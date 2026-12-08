@@ -34,6 +34,7 @@ switch(opcao){
     case 7: 
     console.log('Pedido:', qtdade, 'Caipira\nTotal:', qtdade*22.50)
     default:
-        console.log('Número Inválido! escolha de 1 a 7.')    
+        console.log('Número Inválido! escolha de 1 a 7.') 
+           
 
 }

@@ -20,5 +20,56 @@ for(let i = 1; i<=10; i++ ){
         default:
             console.log('Operador Inválido!')
     
-    }
+    } 
 }
+// while com condição verdadeira
+// let i = 1
+// while(true){
+   // switch(op){
+      // case'+':
+      // console.log(num, op, i, '=', num + i)
+      // break
+       // case '-':
+//              console.log(num, op, i, '=', num - i)
+//         break
+//          case '*':
+//             console.log(num, op, i, '=', num * i)
+//         break
+//          case '/':
+//             console.log(num, op, i, '=', num / i)
+//         break
+//         default:
+//             console.log('Operador Inválido!')
+//     }
+//     if(i === 10){
+//         break
+//     }
+//     i++ // i = i + 1
+// }
+
+
+
+
+
+// while
+// let i = 1
+// while(i<=10){
+//     switch(op){
+//         case '+':
+//             console.log(num, op, i, '=', num + i)
+//         break
+//          case '-':
+//             console.log(num, op, i, '=', num - i)
+//         break
+//          case '*':
+//             console.log(num, op, i, '=', num * i)
+//         break
+//          case '/':
+//             console.log(num, op, i, '=', num / i)
+//         break
+//         default:
+//             console.log('Operador Inválido!')
+//     } 
+//     i++ // i = i + 1
+// }
+   
